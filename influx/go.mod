@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/Scalingo/go-utils/errors/v3 v3.2.1
-	github.com/influxdata/influxdb v1.13.1
+	github.com/influxdata/influxdb v1.13.2
 	github.com/stretchr/testify v1.12.1
 )
 
