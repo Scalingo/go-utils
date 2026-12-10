@@ -226,6 +226,8 @@ updates:
       - dependency-type: "all"
     schedule:
       interval: "monthly"
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
@@ -237,6 +239,8 @@ updates:
       - dependency-type: "all"
     schedule:
       interval: "monthly"
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
