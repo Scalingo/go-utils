@@ -221,6 +221,17 @@ updates:
           - "*"
 
   - package-ecosystem: "gomod"
+    directory: "/prefixedid"
+    allow:
+      - dependency-type: "all"
+    schedule:
+      interval: "monthly"
+    groups:
+      dependencies:
+        patterns:
+          - "*"
+
+  - package-ecosystem: "gomod"
     directory: "/retry"
     allow:
       - dependency-type: "all"
